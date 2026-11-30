@@ -1,0 +1,6 @@
+{
+  "name": "Jenkins Remoting System",
+  "description": "Web-based Jenkins Remoting management and monitoring application demonstrating Controller-to-Agent communication, job scheduling, build execution, and log collection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
